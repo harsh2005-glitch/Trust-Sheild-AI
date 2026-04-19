@@ -1,0 +1,18 @@
+# TrustShield AI — DeepFake Shield — Python ML Server Dependencies
+# RTX 3050 / CUDA 12.1 build
+
+# Web framework
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+pydantic==2.10.3
+
+# PyTorch with CUDA 12.1 support for RTX 3050
+# Install SEPARATELY via: pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu121
+# (do NOT install from this file directly for torch — see start.bat)
+
+# HuggingFace
+transformers==4.47.1
+huggingface_hub==0.26.5
+
+# Audio processing
+soundfile==0.12.1
